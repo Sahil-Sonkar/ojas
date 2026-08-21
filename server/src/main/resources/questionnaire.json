@@ -1,0 +1,974 @@
+{
+  "version": "ojas-q-v2",
+  "groups": [
+    {
+      "id": "darshana",
+      "title": "What is seen",
+      "sanskrit": "Darśana parīkṣā",
+      "blurb": "Aṣṭāṅga Hṛdaya Śārīra 3 — frame, skin, hair, eyes, nails, teeth, joints, gait. Answer the lifelong pattern, not this month’s vikṛti."
+    },
+    {
+      "id": "kriya",
+      "title": "Fire, bowel, and body heat",
+      "sanskrit": "Sparśana · agni · koṣṭha",
+      "blurb": "Sūtrasthāna 1.8 and Śārīra 3 — viṣama / tīkṣṇa / manda agni; krūra / mṛdu / madhyama koṣṭha; heat, sweat, thirst, sleep, stamina."
+    },
+    {
+      "id": "prashna",
+      "title": "What is asked",
+      "sanskrit": "Praśna parīkṣā",
+      "blurb": "Voice, speech, mind, dreams, taste preference, and friendship as Vāgbhaṭa lists them for vāta, pitta, and kapha prakṛti."
+    },
+    {
+      "id": "lifestyle",
+      "title": "Lifestyle now",
+      "sanskrit": "Dinacaryā",
+      "blurb": "Not scored for prakṛti. Used to place meal times and training around how you actually live."
+    },
+    {
+      "id": "constraints",
+      "title": "Kitchen and limits",
+      "sanskrit": "Satmya · upaśaya",
+      "blurb": "Diet type, cuisine, cooking time, allergies, and injuries so the charts can be followed."
+    }
+  ],
+  "questions": [
+    {
+      "id": "frame",
+      "group": "darshana",
+      "kind": "prakriti",
+      "hint": "Darshana · śarīra / saṃhanana (A.H. Śā. 3)",
+      "prompt": "Body frame as it has been most of your life — not a recent weight change.",
+      "options": [
+        {
+          "id": "thin",
+          "label": "Lean and light, often tall or unusually short; joints and veins show",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "medium",
+          "label": "Medium, well-proportioned; loose, leaner joints and muscles",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "solid",
+          "label": "Broad, well-padded; long arms, full chest, wide forehead",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "group": "darshana",
+      "kind": "prakriti",
+      "hint": "Darshana · pramāṇa",
+      "prompt": "How has body weight behaved across your life?",
+      "options": [
+        {
+          "id": "hard_gain",
+          "label": "Stay thin; hard to gain, easy to lose",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "stable",
+          "label": "Stay around a medium weight with some effort",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "easy_gain",
+          "label": "Gain easily, slow to lose; stay strong even on less food",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "skin",
+      "group": "darshana",
+      "kind": "prakriti",
+      "hint": "Darshana · tvak / varṇa (A.H. Śā. 3)",
+      "prompt": "Skin colour and surface — the usual state, not a flare.",
+      "options": [
+        {
+          "id": "dry",
+          "label": "Cracked, dusky or lustreless; dry and rough",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "warm",
+          "label": "Fair-to-white but warm; coppery palms, soles or face; moles, freckles, early wrinkles",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "oily",
+          "label": "Soft, even, slightly oily; ages slowly; colour like wheat, durva, or gold",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "hair",
+      "group": "darshana",
+      "kind": "prakriti",
+      "hint": "Darshana · keśa (A.H. Śā. 3)",
+      "prompt": "Hair on the head.",
+      "options": [
+        {
+          "id": "dry_thin",
+          "label": "Dry, cracked, sparse or lustreless",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "fine",
+          "label": "Brown or scanty; early grey, thinning, or baldness",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "thick",
+          "label": "Thick, dark, unctuous, abundant",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "eyes",
+      "group": "darshana",
+      "kind": "prakriti",
+      "hint": "Darshana · netra (A.H. Śā. 3)",
+      "prompt": "Eyes — size, moisture, and gaze.",
+      "options": [
+        {
+          "id": "dry_round",
+          "label": "Dry, round, dull or restless; lids may stay slightly open in sleep",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "sharp",
+          "label": "Sharp, intense, light-sensitive; reddish tint when tired or angry",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "wide",
+          "label": "Wide, moist, unctuous; red at the corners; long lashes; calm gaze",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "nails",
+      "group": "darshana",
+      "kind": "prakriti",
+      "hint": "Darshana · nakha",
+      "prompt": "Nails.",
+      "options": [
+        {
+          "id": "brittle",
+          "label": "Dry, brittle, ridged or uneven",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "pink",
+          "label": "Soft, pinkish, somewhat thin",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "strong",
+          "label": "Strong, smooth, well-formed",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "lips",
+      "group": "darshana",
+      "kind": "prakriti",
+      "hint": "Darshana · oṣṭha",
+      "prompt": "Lips.",
+      "options": [
+        {
+          "id": "thin_dry",
+          "label": "Thin, dry, or cracked",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "red",
+          "label": "Medium, reddish, easily inflamed",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "full",
+          "label": "Full, moist, even",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "teeth",
+      "group": "darshana",
+      "kind": "prakriti",
+      "hint": "Darshana · danta",
+      "prompt": "Teeth and gums.",
+      "options": [
+        {
+          "id": "irregular",
+          "label": "Irregular, gapped, or protruding",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "sensitive",
+          "label": "Medium set; gums sensitive or receding; yellowish tint",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "even",
+          "label": "Strong, even, well-set",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "joints",
+      "group": "darshana",
+      "kind": "prakriti",
+      "hint": "Darshana · sandhi (A.H. Śā. 3)",
+      "prompt": "Joints and musculature.",
+      "options": [
+        {
+          "id": "prominent",
+          "label": "Prominent, dry; often crack or kunkle when walking",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "loose",
+          "label": "Loose and lean joints and muscles",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "knit",
+          "label": "Deep-seated, unctuous, well-knit; not prominent",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "gait",
+      "group": "darshana",
+      "kind": "prakriti",
+      "hint": "Darshana · gati (A.H. Śā. 3)",
+      "prompt": "Usual walk.",
+      "options": [
+        {
+          "id": "unsteady",
+          "label": "Quick, light, or unsteady; change direction often",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "purposeful",
+          "label": "Purposeful, efficient, determined",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "elephant",
+          "label": "Slow, steady, grounded — classical “elephant gait”",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "group": "kriya",
+      "kind": "prakriti",
+      "hint": "Sparśana · uṣṇa / śīta (A.H. Śā. 3)",
+      "prompt": "Heat and cold in the body, most days.",
+      "options": [
+        {
+          "id": "hate_cold",
+          "label": "Hate cold and wind; hands and feet run cold",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "hate_sun",
+          "label": "Body runs warm; dislike strong sun and heat",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "endure",
+          "label": "Not much troubled by hunger, thirst, strain, or heat",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "sweat",
+      "group": "kriya",
+      "kind": "prakriti",
+      "hint": "Sparśana · sveda / visra-gandha (A.H. Śā. 3)",
+      "prompt": "Sweat and body odour.",
+      "options": [
+        {
+          "id": "little",
+          "label": "Little sweat; skin stays dry",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "profuse",
+          "label": "Heavy sweat; noticeable body smell when hot",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "moderate",
+          "label": "Moderate sweat; mild smell",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "thirst",
+      "group": "kriya",
+      "kind": "prakriti",
+      "hint": "Praśna · tṛṣṇā (A.H. Śā. 3)",
+      "prompt": "Thirst.",
+      "options": [
+        {
+          "id": "forget",
+          "label": "Variable — often forget to drink",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "keen",
+          "label": "Keen, frequent thirst",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "little_need",
+          "label": "Not much troubled by thirst",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "agni",
+      "group": "kriya",
+      "kind": "prakriti",
+      "hint": "Praśna · agni (A.H. Sū. 1.8) — viṣama / tīkṣṇa / manda",
+      "prompt": "Agni — hunger and how food is received.",
+      "options": [
+        {
+          "id": "visama",
+          "label": "Viṣamāgni: irregular — ravenous one day, none the next; gas and bloating",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "tikshna",
+          "label": "Tīkṣṇāgni: sharp, urgent hunger; irritable if a meal is late; heat or acidity",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "manda",
+          "label": "Mandāgni: slow to start; can skip a meal; food sits heavy",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "digestion",
+      "group": "kriya",
+      "kind": "prakriti",
+      "hint": "Praśna · after a usual meal",
+      "prompt": "After a normal meal you usually feel…",
+      "options": [
+        {
+          "id": "gas",
+          "label": "Bloated, gassy, or unpredictable",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "hot",
+          "label": "Hot, acidic, or burning if the food was spicy or delayed",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "heavy",
+          "label": "Heavy, sleepy, or dull",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "kostha",
+      "group": "kriya",
+      "kind": "prakriti",
+      "hint": "Praśna · koṣṭha (A.H. Sū. 1.8) — krūra / mṛdu / madhyama",
+      "prompt": "Koṣṭha — usual bowel pattern.",
+      "options": [
+        {
+          "id": "krura",
+          "label": "Krūra: dry, hard, infrequent; needs oil or effort",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "mridu",
+          "label": "Mṛdu: soft, frequent, or urgent; loose after spice or heat",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "madhyama",
+          "label": "Madhyama: regular, well-formed, neither hard nor loose",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "group": "kriya",
+      "kind": "prakriti",
+      "hint": "Praśna · nidrā (A.H. Śā. 3)",
+      "prompt": "Sleep most nights.",
+      "options": [
+        {
+          "id": "light",
+          "label": "Little, light, or broken; mind keeps running",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "moderate",
+          "label": "Moderate; can run hot; vivid or intense dreams",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "heavy",
+          "label": "Deep and long; hard to wake; drowsy by nature",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "stamina",
+      "group": "kriya",
+      "kind": "prakriti",
+      "hint": "Praśna · bala / vyāyāmaśakti (A.H. Śā. 3)",
+      "prompt": "Strength and stamina.",
+      "options": [
+        {
+          "id": "bursts",
+          "label": "Little reserve — bursts, then exhaustion",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "intense",
+          "label": "Strong focused effort; overheats or burns out if pushed",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "endurance",
+          "label": "Great vigour; slow to start, then does not tire easily",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "group": "prashna",
+      "kind": "prakriti",
+      "hint": "Praśna · śabda / svara (A.H. Śā. 3)",
+      "prompt": "Voice.",
+      "options": [
+        {
+          "id": "harsh",
+          "label": "Interrupted, unsteady, thin, or harsh",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "clear",
+          "label": "Clear, well-projected, sometimes sharp",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "deep",
+          "label": "Deep, slow, resonant — like drum, ocean, or lion",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "speech",
+      "group": "prashna",
+      "kind": "prakriti",
+      "hint": "Praśna · vāk (A.H. Śā. 3)",
+      "prompt": "How much, and how, you speak.",
+      "options": [
+        {
+          "id": "fast",
+          "label": "Talk more, jump topics, sometimes irrelevant",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "precise",
+          "label": "Precise, persuasive; cutting when impatient",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "slow",
+          "label": "Few words, not harsh; slow and measured",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "group": "prashna",
+      "kind": "prakriti",
+      "hint": "Praśna · krodha / bhaya / kṣamā (A.H. Śā. 3)",
+      "prompt": "Under strain you tend to become…",
+      "options": [
+        {
+          "id": "anxious",
+          "label": "Unsteady in courage — anxious, worried, scattered",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "irritable",
+          "label": "Angry, proud, jealous, or impatient",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "withdrawn",
+          "label": "Mild on the surface; withdraw, hold a grudge, or go slow",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "group": "prashna",
+      "kind": "prakriti",
+      "hint": "Praśna · smṛti / medhā (A.H. Śā. 3)",
+      "prompt": "Learning and memory.",
+      "options": [
+        {
+          "id": "quick_forget",
+          "label": "Unsteady memory — grasp quickly, forget quickly",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "sharp",
+          "label": "Highly intelligent; sharp for what matters",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "slow_long",
+          "label": "Slow to learn; long memory and perseverance",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "group": "prashna",
+      "kind": "prakriti",
+      "hint": "Praśna · dhṛti / cetas",
+      "prompt": "Steadiness of mind on a long task.",
+      "options": [
+        {
+          "id": "restless",
+          "label": "Not steadfast — senses pull away; need variety",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "driven",
+          "label": "Face fear and work with intensity; can overshoot",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "methodical",
+          "label": "Slow start, then stay; forgiving, not easily shaken",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "dreams",
+      "group": "prashna",
+      "kind": "prakriti",
+      "hint": "Praśna · svapna (A.H. Śā. 3)",
+      "prompt": "Dreams you remember most often.",
+      "options": [
+        {
+          "id": "sky",
+          "label": "Mountains, trees, flying, roaming in the sky",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "fire",
+          "label": "Fire, lightning, bright sun, conflict, intense colour",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "water",
+          "label": "Lakes, lotus, birds, clouds, still water",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "rasa",
+      "group": "prashna",
+      "kind": "prakriti",
+      "hint": "Praśna · ruci / ṣaḍrasa (A.H. Śā. 3, Sū. 1.14)",
+      "prompt": "Tastes you naturally reach for.",
+      "options": [
+        {
+          "id": "sweet_sour_salt",
+          "label": "Sweet, sour, salty, and hot food — to ground dryness",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "sweet_bitter_cold",
+          "label": "Sweet, astringent, bitter, and cooling food — to quiet heat",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "pungent_dry",
+          "label": "Bitter, astringent, pungent, hot, dry, and smaller portions — and still stay strong",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "friendship",
+      "group": "prashna",
+      "kind": "prakriti",
+      "hint": "Praśna · maitrī (A.H. Śā. 3)",
+      "prompt": "Friendship and attachment.",
+      "options": [
+        {
+          "id": "unsteady",
+          "label": "Unsteady — many acquaintances, hard to hold a bond",
+          "vata": 2,
+          "pitta": 0,
+          "kapha": 0
+        },
+        {
+          "id": "loyal_intense",
+          "label": "Affectionate to dependents; intense, sometimes jealous",
+          "vata": 0,
+          "pitta": 2,
+          "kapha": 0
+        },
+        {
+          "id": "steadfast",
+          "label": "Few, deep, lasting friendships; slow to forgive a real slight",
+          "vata": 0,
+          "pitta": 0,
+          "kapha": 2
+        }
+      ]
+    },
+    {
+      "id": "wake",
+      "group": "lifestyle",
+      "kind": "choice",
+      "hint": "Dinacaryā — needed for meal timing, not for scoring prakriti",
+      "prompt": "When do you usually wake?",
+      "options": [
+        {
+          "id": "early",
+          "label": "Before 6:30am"
+        },
+        {
+          "id": "regular",
+          "label": "6:30–8:00am"
+        },
+        {
+          "id": "late",
+          "label": "After 8:00am"
+        }
+      ]
+    },
+    {
+      "id": "meals",
+      "group": "lifestyle",
+      "kind": "choice",
+      "prompt": "How regular are your meals right now?",
+      "options": [
+        {
+          "id": "regular",
+          "label": "Same windows most days"
+        },
+        {
+          "id": "irregular",
+          "label": "Times drift with work"
+        },
+        {
+          "id": "skipped",
+          "label": "I often skip breakfast or lunch"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "group": "lifestyle",
+      "kind": "choice",
+      "prompt": "Work pattern?",
+      "options": [
+        {
+          "id": "desk",
+          "label": "Mostly sitting / screens"
+        },
+        {
+          "id": "mixed",
+          "label": "Mix of desk and moving around"
+        },
+        {
+          "id": "physical",
+          "label": "On my feet or physical labour"
+        }
+      ]
+    },
+    {
+      "id": "activity",
+      "group": "lifestyle",
+      "kind": "choice",
+      "prompt": "Current movement outside work?",
+      "options": [
+        {
+          "id": "low",
+          "label": "Little on purpose — walks if at all"
+        },
+        {
+          "id": "moderate",
+          "label": "2–4 sessions a week"
+        },
+        {
+          "id": "high",
+          "label": "Training most days"
+        }
+      ]
+    },
+    {
+      "id": "diet_type",
+      "group": "constraints",
+      "kind": "choice",
+      "prompt": "How do you eat?",
+      "options": [
+        {
+          "id": "vegetarian",
+          "label": "Vegetarian"
+        },
+        {
+          "id": "eggetarian",
+          "label": "Vegetarian + eggs"
+        },
+        {
+          "id": "nonveg",
+          "label": "Non-vegetarian"
+        }
+      ]
+    },
+    {
+      "id": "cuisine",
+      "group": "constraints",
+      "kind": "choice",
+      "prompt": "Home cuisine you actually cook from?",
+      "options": [
+        {
+          "id": "north",
+          "label": "North Indian"
+        },
+        {
+          "id": "south",
+          "label": "South Indian"
+        },
+        {
+          "id": "mixed",
+          "label": "Mixed / no single region"
+        }
+      ]
+    },
+    {
+      "id": "cooking",
+      "group": "constraints",
+      "kind": "choice",
+      "prompt": "Cooking capacity on a weekday?",
+      "options": [
+        {
+          "id": "elaborate",
+          "label": "I can cook a proper meal"
+        },
+        {
+          "id": "simple",
+          "label": "One pan / 20–30 minutes"
+        },
+        {
+          "id": "minimal",
+          "label": "Assemble, leftover, or very little cooking"
+        }
+      ]
+    },
+    {
+      "id": "allergies",
+      "group": "constraints",
+      "kind": "text",
+      "prompt": "Foods you cannot eat (allergies or strict avoids).",
+      "placeholder": "e.g. dairy, gluten, peanuts",
+      "optional": true
+    },
+    {
+      "id": "injuries",
+      "group": "constraints",
+      "kind": "text",
+      "prompt": "Injuries or limits a workout should respect.",
+      "placeholder": "e.g. left knee, lower back",
+      "optional": true
+    }
+  ]
+}
